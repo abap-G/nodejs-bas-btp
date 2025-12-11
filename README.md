@@ -27,3 +27,4 @@ zgaoweb('Rainbow');
 [daviddm-url]: https://david-dm.org//zgaoweb
 [coveralls-image]: https://coveralls.io/repos//zgaoweb/badge.svg
 [coveralls-url]: https://coveralls.io/r//zgaoweb
+connected to GitHub
